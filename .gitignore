@@ -1,0 +1,78 @@
+# ─── Environment / secrets ────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ─── Node / npm ───────────────────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+.yarn/install-state.gz
+
+# ─── TypeScript build output ──────────────────────────────────────────────────
+dist/
+build/
+*.tsbuildinfo
+
+# ─── Backend specific ─────────────────────────────────────────────────────────
+backend/dist/
+backend/node_modules/
+backend/src/db/*.db
+
+# ─── Web (Vite) ───────────────────────────────────────────────────────────────
+web/dist/
+web/node_modules/
+
+# ─── React Native / Metro ─────────────────────────────────────────────────────
+mobile/node_modules/
+mobile_temp/node_modules/
+mobile_temp/.bundle/
+mobile_temp/android/.gradle/
+mobile_temp/android/app/build/
+mobile_temp/android/build/
+mobile_temp/android/local.properties
+mobile_temp/ios/build/
+mobile_temp/ios/Pods/
+mobile_temp/ios/*.xcworkspace
+mobile_temp/.metro-health-check*
+
+# ─── Android ──────────────────────────────────────────────────────────────────
+*.apk
+*.aab
+*.keystore
+!mobile_temp/android/app/debug.keystore
+*.jks
+local.properties
+
+# ─── iOS ──────────────────────────────────────────────────────────────────────
+*.ipa
+*.dSYM.zip
+*.dSYM
+DerivedData/
+*.xcuserstate
+
+# ─── Cairo / Scarb ────────────────────────────────────────────────────────────
+contracts/target/
+
+# ─── Editors / OS ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+
+# ─── Test / coverage ──────────────────────────────────────────────────────────
+coverage/
+.nyc_output/
+
+# ─── Kiro ─────────────────────────────────────────────────────────────────────
+.kiro/settings/

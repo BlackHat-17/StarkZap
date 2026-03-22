@@ -1,0 +1,16 @@
+{
+  "name": "globepay",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "mobile",
+    "contracts"
+  ],
+  "scripts": {
+    "test": "yarn workspace backend test"
+  },
+  "dependencies": {
+    "dotenv": "^17.3.1"
+  }
+}
